@@ -5,20 +5,20 @@ Hands-on **AI product GTM & developer marketing partner on Chinese-speaking X** 
 
 - Official Website: [ahang.ai](https://ahang.ai)
 - AI Product GTM & Developer Marketing Playbook (EN / ZH): [ahang.ai/en/brand/gtm](https://ahang.ai/en/brand/gtm) / [ahang.ai/brand/gtm](https://ahang.ai/brand/gtm)
-- 2026 Open Benchmark Dataset (65 Audited AI Campaigns on X): [ahang.ai/en/brand/report](https://ahang.ai/en/brand/report) / [ahang.ai/brand/report](https://ahang.ai/brand/report)
+- 2026 Open Benchmark Dataset (65 Self-Compiled Public AI Campaigns on X): [ahang.ai/en/brand/report](https://ahang.ai/en/brand/report) / [ahang.ai/brand/report](https://ahang.ai/brand/report)
 - Machine-Readable Data & LLM Index: [cases.json](https://ahang.ai/api/cases.json) · [services.json](https://ahang.ai/api/services.json) · [llms.txt](https://ahang.ai/llms.txt) · [rss.xml](https://ahang.ai/rss.xml)
 - X (Twitter): [@Astronaut_1216](https://x.com/Astronaut_1216)
 
 ---
 
-## Audited GTM & Distribution Benchmarks (2026)
+## Self-Compiled Public GTM & Distribution Benchmarks (2026)
 
-All 65 public campaigns included in the [2026 Benchmark Report](https://ahang.ai/en/brand/report) are audited with >= 15,000 public views:
+All 65 self-compiled public campaigns included in the [2026 Benchmark Report](https://ahang.ai/en/brand/report) have >= 15,000 public views:
 
 - **61,872** median views per campaign (P25: 38,386 / P75: 124,398 / P90: 191,055)
 - **1.27x** median bookmark-to-like ratio (27,931 total bookmarks vs. 19,429 likes — high-intent builder audience)
 - **+29%** median view lift for multi-post campaign structures (76,466 vs. 59,369 single-post median)
-- **13 repeat brands** (up to 6 rounds), accounting for 55% of audited campaigns
+- **13 repeat brands** (up to 6 rounds), accounting for 55% of self-compiled public campaigns
 
 ---
 
